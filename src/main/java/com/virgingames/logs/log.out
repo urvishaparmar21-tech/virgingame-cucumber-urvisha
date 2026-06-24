@@ -1,0 +1,288 @@
+2025-01-15 14:01:250 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (5f4eda6bd4e9f74273551943038d328c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 14:01:379 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (5f4eda6bd4e9f74273551943038d328c)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 14:01:395 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 14:01:665 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (43890751f6023c79388ee2a7dcbed36c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 14:01:798 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (43890751f6023c79388ee2a7dcbed36c)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 14:01:147 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 15:01:187 INFO  HomePage :23 - Clicking on allow cookies : [[FirefoxDriver: firefox on windows (7be90ef3-234c-4c01-871e-769bcdf15dc4)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:442 INFO  HomePage :28 - Clicking on online slot : [[FirefoxDriver: firefox on windows (7be90ef3-234c-4c01-871e-769bcdf15dc4)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 15:01:451 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 15:01:885 INFO  HomePage :23 - Clicking on allow cookies : [[FirefoxDriver: firefox on windows (3883eb19-ea9f-4ff1-a5e2-f6c9c5eb3b34)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:130 INFO  BlogPage :23 - Clicking on the blog tab : [[FirefoxDriver: firefox on windows (3883eb19-ea9f-4ff1-a5e2-f6c9c5eb3b34)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 15:01:149 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 15:01:552 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (a57723dad430f72b039306519d239de3)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:673 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (a57723dad430f72b039306519d239de3)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 15:01:684 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 15:01:723 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (3941692a18a557a86fb97aaf32853ea4)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:825 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (3941692a18a557a86fb97aaf32853ea4)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 15:01:17 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 15:01:573 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (99db5b7b17c08362429bc68fefc8f5c7)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:679 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (99db5b7b17c08362429bc68fefc8f5c7)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 15:01:690 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 15:01:585 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (c7a16ef422e69b03b11e25cde68bd231)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:690 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (c7a16ef422e69b03b11e25cde68bd231)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 15:01:178 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (89adf5048faf23e4a11f1beaca2f6666)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:293 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (89adf5048faf23e4a11f1beaca2f6666)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 15:01:306 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 15:01:09 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (533b8347f0d21037e318ff1987c6ed73)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:157 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (533b8347f0d21037e318ff1987c6ed73)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 15:01:567 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 15:01:472 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (2f507a69d8740ff98c4afa55ba4d202d)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:617 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (2f507a69d8740ff98c4afa55ba4d202d)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 15:01:630 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 15:01:898 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (8519c8787bfdf5f33889ecdd10d7429e)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 15:01:986 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (8519c8787bfdf5f33889ecdd10d7429e)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 15:01:358 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 18:01:331 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (94228f2fe25ab51ea0d0c2a4e6e1f34a)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 18:01:438 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (94228f2fe25ab51ea0d0c2a4e6e1f34a)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 18:01:450 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 18:01:865 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (17b8bb47b99d575b435d69132387bd39)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 18:01:980 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (17b8bb47b99d575b435d69132387bd39)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 18:01:358 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 18:01:316 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (70bae62834cad213d044034256e1d84c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 18:01:439 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (70bae62834cad213d044034256e1d84c)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 18:01:476 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 18:01:534 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (dc96db62128ac8d8485b6d20208de444)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 18:01:650 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (dc96db62128ac8d8485b6d20208de444)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 18:01:21 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-15 19:01:124 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (0d2893f437bd3241f252a0165dbecaea)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 19:01:231 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (0d2893f437bd3241f252a0165dbecaea)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-15 19:01:242 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-15 19:01:464 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (84a5ac577082c71f1d0c9b6908f27096)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-15 19:01:420 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (84a5ac577082c71f1d0c9b6908f27096)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-15 19:01:455 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 15:01:378 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (a1ef51a90c97e05fa44af4a8cd0d21ba)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 15:01:508 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (a1ef51a90c97e05fa44af4a8cd0d21ba)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 15:01:521 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 15:01:758 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (44498bd6301339183a132b0242bb3fe9)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 15:01:996 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (44498bd6301339183a132b0242bb3fe9)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 15:01:534 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 16:01:942 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (06fb96ee1b743d2fc15eb944f6fefd72)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 16:01:65 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (06fb96ee1b743d2fc15eb944f6fefd72)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 16:01:81 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 16:01:409 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (0710465a0db1a872df60c6006802862b)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 16:01:41 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (0710465a0db1a872df60c6006802862b)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 16:01:199 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 16:01:894 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (85e49c6ca9c9fcc8bc26d85b6f263c75)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 16:01:64 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (85e49c6ca9c9fcc8bc26d85b6f263c75)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 16:01:142 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 16:01:885 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (e78cbf2c02d50c65811fc2153bf2e01e)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 16:01:96 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (e78cbf2c02d50c65811fc2153bf2e01e)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 16:01:531 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 16:01:43 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (951a5fadae135bf6dc5f511c30d2b61c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 16:01:193 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (951a5fadae135bf6dc5f511c30d2b61c)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 16:01:213 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 16:01:28 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (5c5e69119fed563f2520e63a1e2bf070)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 16:01:569 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (5c5e69119fed563f2520e63a1e2bf070)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 16:01:723 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 20:01:522 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (bc5fd916252fff262e01c9d5b88f7861)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 20:01:663 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (bc5fd916252fff262e01c9d5b88f7861)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 20:01:681 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 20:01:552 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (a6a9939fc9fefb18d105e2c2a5571ebc)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 20:01:692 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (a6a9939fc9fefb18d105e2c2a5571ebc)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 20:01:957 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 20:01:968 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (615954368f428a4edcab746d2b5f3426)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 20:01:52 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (615954368f428a4edcab746d2b5f3426)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 20:01:58 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 20:01:601 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (8d0cf2757e8a1aad99a430203b70deb0)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 20:01:760 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (8d0cf2757e8a1aad99a430203b70deb0)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 20:01:148 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 20:01:883 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (fa43ad7fd3109e4a5f6e3a4f27a21f39)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 20:01:39 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (fa43ad7fd3109e4a5f6e3a4f27a21f39)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 20:01:60 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 20:01:959 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (c58755b17f836c1f5afee62dd11600c6)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 20:01:95 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (c58755b17f836c1f5afee62dd11600c6)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 20:01:485 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:77 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (65f856b73e2da67d7c175bc17ea1b88f)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:347 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (65f856b73e2da67d7c175bc17ea1b88f)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:874 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:117 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (e88c47874aa62dbaf71e6a59b7244856)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:559 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (e88c47874aa62dbaf71e6a59b7244856)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:875 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:385 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (9b05c1994e632ee170b78d0b866a6109)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:561 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (9b05c1994e632ee170b78d0b866a6109)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:956 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:932 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (0629f56e10981ce6cf4a0e5d52dcb499)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:202 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (0629f56e10981ce6cf4a0e5d52dcb499)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:591 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:40 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (05c25b8523911c6b2aee373222619adc)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:225 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (05c25b8523911c6b2aee373222619adc)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:682 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:623 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (56a15314a54eb88a5b66152772359729)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:801 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (56a15314a54eb88a5b66152772359729)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:202 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:514 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (aef65b68da9693ab507f5ff3967d94b2)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:627 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (aef65b68da9693ab507f5ff3967d94b2)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:640 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:796 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (6dd027de64626134614cb0c4c0f79295)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:955 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (6dd027de64626134614cb0c4c0f79295)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:413 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:441 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (95cb52e370c0f046bbd286fe3ad4cce0)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:558 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (95cb52e370c0f046bbd286fe3ad4cce0)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:569 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:954 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (af0c7199c8f9d66e41290f004e43d87a)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:195 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (af0c7199c8f9d66e41290f004e43d87a)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:706 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:841 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (b7af9cdd54e2d94d90ce9ea6057f6663)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:968 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (b7af9cdd54e2d94d90ce9ea6057f6663)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:986 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:461 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (5d500910288b5ed1ae19bd48ade2ee41)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:637 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (5d500910288b5ed1ae19bd48ade2ee41)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:77 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (1ecf5d139372fb8321ba4ada303acd40)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:209 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (1ecf5d139372fb8321ba4ada303acd40)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:233 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:711 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (3b38e41c302b834cc54599e22e92a8c5)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:818 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (3b38e41c302b834cc54599e22e92a8c5)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:951 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 21:01:786 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (6f086109d43b4e1a2aaf4b3ee0c1c227)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:935 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (6f086109d43b4e1a2aaf4b3ee0c1c227)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 21:01:953 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 21:01:689 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (9136412d64859d30b4bf303de7403c1a)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 21:01:797 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (9136412d64859d30b4bf303de7403c1a)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 21:01:132 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:60 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (b588fe0d97ce8f20c14bf3d613576ef0)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:179 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (b588fe0d97ce8f20c14bf3d613576ef0)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:201 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:878 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (9709dbad56bdfc75c6d0518d84ec7a09)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:976 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (9709dbad56bdfc75c6d0518d84ec7a09)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:354 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:598 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (bb55aafe8ed9f7e06736bc076e8edc9d)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:691 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (bb55aafe8ed9f7e06736bc076e8edc9d)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:713 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:381 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (e7bf2bb1f62f3da172c28ae711ff0da3)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:562 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (e7bf2bb1f62f3da172c28ae711ff0da3)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:824 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (cbed3a9c389b483d2c7014b9d224424f)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:923 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (cbed3a9c389b483d2c7014b9d224424f)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:934 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:448 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (ab0d2a76c958ab74e86778bb8cd6015b)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:574 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (ab0d2a76c958ab74e86778bb8cd6015b)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:463 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (1fa9eea8167fec1a065bea040c838521)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:542 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (1fa9eea8167fec1a065bea040c838521)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:561 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:531 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (74b735034b5a0ae2f3a6403017733a8c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:624 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (74b735034b5a0ae2f3a6403017733a8c)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:236 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (1122b7d9ccf61e84a6ee4240280beb0d)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:333 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (1122b7d9ccf61e84a6ee4240280beb0d)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:352 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:164 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (95768fd4ee44c44ba43c870b2cb3a2e9)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:261 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (95768fd4ee44c44ba43c870b2cb3a2e9)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:635 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:791 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (a312e4dad9f857c8957653896324a01c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:52 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (a312e4dad9f857c8957653896324a01c)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:91 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:684 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (cd58e42152f6b74dfe02169ccbb0c079)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:785 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (cd58e42152f6b74dfe02169ccbb0c079)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:978 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:288 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (691e204cb10f332c11cbc532ee96d7e0)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:367 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (691e204cb10f332c11cbc532ee96d7e0)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:397 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:49 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (48f96a9cabc1c5b4bf610045cfef505f)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:150 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (48f96a9cabc1c5b4bf610045cfef505f)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:312 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:853 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (f8ff0846c302021ab397f8b61c6615e9)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:971 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (f8ff0846c302021ab397f8b61c6615e9)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:993 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:741 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (cb3bd36fa4741fc6c1fb50d742233e5b)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:834 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (cb3bd36fa4741fc6c1fb50d742233e5b)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:999 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:274 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (3c21ffbc58dd1a52c6c197810a62d452)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:360 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (3c21ffbc58dd1a52c6c197810a62d452)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:384 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:156 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (09cf5b7ae9a6d8aab34e4d46a61ad5f6)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:254 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (09cf5b7ae9a6d8aab34e4d46a61ad5f6)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:538 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-16 22:01:504 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (764d645aef0f899b6e508636bbb198d4)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:617 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (764d645aef0f899b6e508636bbb198d4)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-16 22:01:630 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-16 22:01:249 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (684849aeb4922d90d9a32ba2496ab777)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-16 22:01:372 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (684849aeb4922d90d9a32ba2496ab777)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-16 22:01:701 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-17 14:01:759 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (35aaa9c69e37d9c1a365e3de4c8dc540)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:71 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (35aaa9c69e37d9c1a365e3de4c8dc540)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 14:01:109 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 14:01:726 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (62fa654ca9c2c0741fac4b40884b7834)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:829 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (62fa654ca9c2c0741fac4b40884b7834)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 14:01:454 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (37c20a3e18ed11023da9bde93a9fddf3)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:793 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (37c20a3e18ed11023da9bde93a9fddf3)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 14:01:834 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 14:01:587 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (0476f8f0b716a6f9691c5723b27a897a)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:814 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (0476f8f0b716a6f9691c5723b27a897a)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 14:01:803 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-17 14:01:608 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (c6596992fbe61285dee1ad1cc3b00fa9)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:820 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (c6596992fbe61285dee1ad1cc3b00fa9)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 14:01:844 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 14:01:37 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (4667a9a2e2abca2593fb4f88ef9c4eb9)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:143 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (4667a9a2e2abca2593fb4f88ef9c4eb9)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 14:01:334 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-17 14:01:273 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (37df86cedb788360a21c37c2157d0f23)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:362 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (37df86cedb788360a21c37c2157d0f23)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 14:01:383 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 14:01:657 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (961153ff9805181ba58b512d8cee1c04)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:737 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (961153ff9805181ba58b512d8cee1c04)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 14:01:847 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-17 14:01:278 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (27b3cde4b8ccffec3ce86acfa6146e7e)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:405 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (27b3cde4b8ccffec3ce86acfa6146e7e)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 14:01:426 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 14:01:216 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (a7e2f428641f6dbb9c32b118a243c4e4)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:309 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (a7e2f428641f6dbb9c32b118a243c4e4)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 14:01:987 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (979a6d10f1b62266d4ff9bca9ac7915c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:99 INFO  HomePage :28 - Clicking on online slot : [[ChromeDriver: chrome on windows (979a6d10f1b62266d4ff9bca9ac7915c)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 14:01:119 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 14:01:733 INFO  HomePage :23 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (12db9d7fd99f987598cccad44202bef6)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 14:01:827 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (12db9d7fd99f987598cccad44202bef6)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 14:01:01 INFO  BlogPage :28 - Getting welcome text : Welcome to the Virgin Games Blog
+2025-01-17 17:01:778 INFO  HomePage :24 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (b5bf87d7dd7400d9cd3b5f554e9be419)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:915 INFO  HomePage :29 - Clicking on online slot : [[ChromeDriver: chrome on windows (b5bf87d7dd7400d9cd3b5f554e9be419)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 17:01:941 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 17:01:623 INFO  HomePage :24 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (029855ce8c2a69c5ed54cf89016d8668)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:747 INFO  BlogPage :23 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (029855ce8c2a69c5ed54cf89016d8668)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 17:01:857 INFO  BlogPage :28 - Getting the welcome text : Welcome to the Virgin Games Blog
+2025-01-17 17:01:802 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (a01d47f41666995cec788206365c648e)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:152 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (a01d47f41666995cec788206365c648e)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 17:01:196 INFO  OnlineSlotPage :16 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 17:01:807 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (4d48bc90617c1156762d01887b1e9772)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:116 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (4d48bc90617c1156762d01887b1e9772)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 17:01:364 INFO  BlogPage :28 - Getting the welcome text : Welcome to the Virgin Games Blog
+2025-01-17 17:01:105 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (760059f7d73276c199eb17e58bab67d6)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:711 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (760059f7d73276c199eb17e58bab67d6)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 17:01:758 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 17:01:83 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (ca003ab2be7f6a50710d8164a136c45d)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:340 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (ca003ab2be7f6a50710d8164a136c45d)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 17:01:866 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (2fe1c591e287a0b2aca541bb555d6854)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:464 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (2fe1c591e287a0b2aca541bb555d6854)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 17:01:505 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 17:01:96 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (508fca3d582a08a7f962b11aaffb42eb)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:210 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (508fca3d582a08a7f962b11aaffb42eb)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 17:01:454 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (43dd8525302880c87942dde793fd4573)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:759 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (43dd8525302880c87942dde793fd4573)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 17:01:795 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 17:01:19 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (e81ec5fb018efd7c11ed579d01521677)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 17:01:142 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (e81ec5fb018efd7c11ed579d01521677)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 17:01:369 INFO  BlogPage :20 - Getting the welcome text : Welcome to the Virgin Games Blog
+2025-01-17 20:01:75 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (c55dfbcdcaee1bde91d30b22aad3b18e)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 20:01:207 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (c55dfbcdcaee1bde91d30b22aad3b18e)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 20:01:221 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 20:01:130 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (7dd0e582cf5cf00a2d3aae57d0379271)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 20:01:362 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (7dd0e582cf5cf00a2d3aae57d0379271)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 20:01:571 INFO  BlogPage :20 - Getting the welcome text : Welcome to the Virgin Games Blog
+2025-01-17 21:01:983 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (208a989adcd91a560d32353093407fe7)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 21:01:66 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (208a989adcd91a560d32353093407fe7)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-17 21:01:78 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-17 21:01:327 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (72c0e72b8b6e07fe7acae8bd2a20c105)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-17 21:01:582 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (72c0e72b8b6e07fe7acae8bd2a20c105)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-17 21:01:699 INFO  BlogPage :20 - Getting the welcome text : Welcome to the Virgin Games Blog
+2025-01-18 06:01:376 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (43de4bbb98dba90c96753c0d9ad88d0e)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-18 06:01:713 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (43de4bbb98dba90c96753c0d9ad88d0e)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-18 06:01:890 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-18 06:01:465 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (9727bb8926775067a244a65a1271f53b)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-18 06:01:798 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (9727bb8926775067a244a65a1271f53b)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-18 06:01:900 INFO  BlogPage :20 - Getting the welcome text : Welcome to the Virgin Games Blog
+2025-01-18 06:01:156 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (2d73efdcd29545500b19590b4480a92f)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-18 06:01:492 INFO  HomePage :33 - Clicking on online slot : [[ChromeDriver: chrome on windows (2d73efdcd29545500b19590b4480a92f)] -> xpath: //span[contains(text(),'Online Slots')]]
+2025-01-18 06:01:603 INFO  OnlineSlotPage :12 - Getting the Online slot link  : https://www.virgingames.com/uk/slots
+2025-01-18 06:01:623 INFO  HomePage :28 - Clicking on allow cookies : [[ChromeDriver: chrome on windows (6f532a8172317a806e30b6516e6d066c)] -> xpath: //label[contains(text(),'Allow all cookies')]]
+2025-01-18 06:01:919 INFO  HomePage :38 - Clicking on the blog tab : [[ChromeDriver: chrome on windows (6f532a8172317a806e30b6516e6d066c)] -> xpath: //span[contains(text(),'Blog')]]
+2025-01-18 06:01:33 INFO  BlogPage :20 - Getting the welcome text : Welcome to the Virgin Games Blog
+2026-06-24 10:06:883 WARN  FileSystemFontProvider :607 - New fonts found, font cache will be re-built
+2026-06-24 10:06:883 WARN  FileSystemFontProvider :360 - Building on-disk font cache, this may take a while
+2026-06-24 10:06:972 WARN  FileSystemFontProvider :363 - Finished building on-disk font cache, found 451 fonts
